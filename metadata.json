@@ -1,0 +1,6 @@
+{
+  "name": "Matrix Storyboarder",
+  "description": "Expert video prompt compilation engine for I2V generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
